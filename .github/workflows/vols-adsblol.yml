@@ -136,12 +136,61 @@ jobs:
           print(json.dumps(rapport, ensure_ascii=False))
           PYEOF
           python3 /tmp/vols.py "${{ steps.dl.outputs.jour }}"
+      - name: Nouvelles lignes et lignes arrêtées
+        if: steps.dl.outputs.ok == '1'
+        continue-on-error: true
+        run: |
+          cat > /tmp/lignes.py <<'PYEOF'
+          """Compare la dernière semaine aux 60 jours d'avant, ligne par ligne (départ-arrivée, vols de compagnies seulement :
+          indicatif de 3 lettres suivi d'un chiffre). Prudence, car la couverture des antennes ADS-B n'est pas parfaite :
+          - nouvelle ligne : vue au moins 3 jours sur les 7 derniers, jamais avant, alors que les deux aéroports étaient bien
+            couverts avant (au moins 100 vols de compagnies observés chacun) ;
+          - ligne arrêtée : vue au moins un jour sur deux avant, plus du tout depuis 10 jours, alors que les deux aéroports
+            ont encore du trafic observé ;
+          - il faut au moins 21 jours d'historique avant la dernière semaine : avant, le fichier dit « pas encore prêt »."""
+          import json, gzip, glob, re, datetime, collections, pathlib
+          F = sorted(glob.glob("jours/*.json.gz"))[-67:]
+          J = [pathlib.Path(f).name[:10] for f in F]
+          RX = re.compile(r"^([A-Z]{3})\d")
+          par_jour = {}
+          for f, j in zip(F, J):
+              d = json.load(gzip.open(f)); ch = d["champs"]; iI, iD, iA = ch.index("indicatif"), ch.index("depart"), ch.index("arrivee")
+              L = collections.defaultdict(lambda: [0, collections.Counter()]); AP = collections.Counter()
+              for v in d["vols"]:
+                  m = RX.match(v[iI] or "")
+                  if not m or not v[iD] or not v[iA] or v[iD] == v[iA]: continue
+                  k = v[iD] + "-" + v[iA]; L[k][0] += 1; L[k][1][m.group(1)] += 1; AP[v[iD]] += 1; AP[v[iA]] += 1
+              par_jour[j] = (L, AP)
+          rec, avant = J[-7:], J[:-7]
+          res = {"maj": J[-1] if J else "", "jours_observes": len(J), "pret": len(avant) >= 21, "periode_recente": rec[:1] + rec[-1:], "periode_avant": avant[:1] + avant[-1:], "nouvelles": [], "arretees": []}
+          if res["pret"]:
+              def cumul(js):
+                  L = collections.defaultdict(lambda: [0, set(), collections.Counter()]); AP = collections.Counter()
+                  for j in js:
+                      l, ap = par_jour[j]; AP.update(ap)
+                      for k, (n, c) in l.items(): L[k][0] += n; L[k][1].add(j); L[k][2].update(c)
+                  return L, AP
+              R, APr = cumul(rec); A, APa = cumul(avant); R10, _ = cumul(J[-10:])
+              for k, (n, js, c) in R.items():
+                  dep, arr = k.split("-")
+                  if len(js) >= 3 and k not in A and APa[dep] >= 100 and APa[arr] >= 100:
+                      res["nouvelles"].append({"ligne": k, "depart": dep, "arrivee": arr, "jours": len(js), "vols": n, "compagnies": [x for x, _ in c.most_common(3)]})
+              for k, (n, js, c) in A.items():
+                  dep, arr = k.split("-")
+                  if len(js) >= len(avant) / 2 and k not in R10 and APr[dep] >= 50 and APr[arr] >= 50:
+                      res["arretees"].append({"ligne": k, "depart": dep, "arrivee": arr, "jours_avant": len(js), "vols_avant": n, "compagnies": [x for x, _ in c.most_common(3)]})
+              res["nouvelles"].sort(key=lambda x: -x["vols"]); res["arretees"].sort(key=lambda x: -x["vols_avant"])
+              res["nouvelles"], res["arretees"] = res["nouvelles"][:400], res["arretees"][:400]
+          pathlib.Path("nouvelles-lignes.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+          print(len(J), "jours ;", "prêt" if res["pret"] else "historique insuffisant", ";", len(res["nouvelles"]), "nouvelles,", len(res["arretees"]), "arrêtées")
+          PYEOF
+          python3 /tmp/lignes.py
       - name: Enregistrer
         if: steps.dl.outputs.ok == '1'
         run: |
           git config user.name "robot-cotes-et-routes"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A jours lignes index.json stats.json rapport.json
+          git add -A jours lignes index.json stats.json rapport.json nouvelles-lignes.json
           if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
           git commit -qm "Vols du monde entier (ADSB.lol) : ${{ steps.dl.outputs.jour }}"
           for essai in 1 2 3; do git push -q && exit 0; sleep 10; git pull -q --rebase; done; exit 1
