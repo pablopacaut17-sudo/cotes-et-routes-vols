@@ -119,9 +119,9 @@ jobs:
                   for t, n in x["types"].items(): y["types"][t] = y["types"].get(t, 0) + n
           fm.write_text(json.dumps(m, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
           # Vols détaillés gardés jusqu'à 900 Mo : les journées les plus anciennes partent les premières
-          fichiers = sorted(D.glob("????-??-??.json.gz"))
-          while fichiers and sum(f.stat().st_size for f in fichiers) > 900 * 1024 * 1024:
-              fichiers.pop(0).unlink()
+          anciens = sorted(D.glob("????-??-??.json.gz"))  # (ne pas réutiliser « fichiers », qui compte les fichiers d'avions lus)
+          while anciens and sum(f.stat().st_size for f in anciens) > 900 * 1024 * 1024:
+              anciens.pop(0).unlink()
           jours = sorted(f.name[:10] for f in D.glob("????-??-??.json.gz"))
           (pathlib.Path("index.json")).write_text(json.dumps({"jours": jours, "source": "ADSB.lol (ODbL 1.0)"}, separators=(",", ":")), encoding="utf-8")
           # Statistiques pour le compteur de Cotes & Routes : nombre de vols et de données de l'archive
