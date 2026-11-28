@@ -1,0 +1,1 @@
+{"code":"AUL","nom":"Aeroflot-Nord","iata":"5N","pays":"Russia","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":15,"avions":6,"types":{"B738":14,"B737":1},"routes":[["LED","KGD",1,1],["KGD","LED",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

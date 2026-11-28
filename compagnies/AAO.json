@@ -1,0 +1,1 @@
+{"code":"AAO","nom":"Atlantis Airlines (USA)","iata":"","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":10,"avions":4,"types":{"PC12":6,"E50P":3},"routes":[["VIE","WAW",1,1],["WAW","KRK",1,1],["KRK","PRG",1,1],["PRG","OTP",1,1],["OTP","PRG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

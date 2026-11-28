@@ -1,0 +1,1 @@
+{"code":"FWI","nom":"Air Caraïbes","iata":"TX","pays":"France","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":71,"avions":10,"types":{"AT76":49,"A35K":11,"A333":6,"A359":3,"C208":2},"routes":[["PTP","FDF",12,2],["FDF","PTP",10,2],["ORY","PTP",2,2],["ORY","FDF",2,2]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

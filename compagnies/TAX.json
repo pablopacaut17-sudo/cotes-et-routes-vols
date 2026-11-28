@@ -1,0 +1,1 @@
+{"code":"TAX","nom":"Travelair","iata":"","pays":"Germany","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":33,"avions":6,"types":{"A333":33},"routes":[["NRT","DMK",5,2],["KIX","DMK",4,2],["DMK","KIX",3,2],["DMK","NRT",2,1],["DMK","CTS",1,1],["CTS","DMK",1,1],["NGO","DMK",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

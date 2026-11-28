@@ -1,0 +1,1 @@
+{"code":"SAZ","nom":"Swiss Air-Ambulance","iata":"","pays":"Switzerland","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":8,"avions":2,"types":{"CL60":8},"routes":[["DMK","ZRH",1,1],["GVA","ZRH",1,1],["ZRH","ACE",1,1],["ACE","ZRH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

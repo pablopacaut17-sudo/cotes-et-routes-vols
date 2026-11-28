@@ -1,0 +1,1 @@
+{"code":"FRA","nom":"FR Aviation","iata":"","pays":"United Kingdom","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":5,"avions":2,"types":{"FA20":3,"BN2T":1},"routes":[["MME","MPL",1,1],["MPL","BDS",1,1],["BDS","PFO",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

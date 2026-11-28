@@ -1,0 +1,1 @@
+{"code":"ADS","nom":"Aviones de Sonora","iata":"","pays":"Mexico","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":5,"avions":3,"types":{"F2TH":3,"C680":2},"routes":[["SJC","YVR",1,1],["YVR","PSP",1,1],["YVR","LAX",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

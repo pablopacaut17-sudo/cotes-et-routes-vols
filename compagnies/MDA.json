@@ -1,0 +1,1 @@
+{"code":"MDA","nom":"Mandarin Airlines","iata":"AE","pays":"Taiwan","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":146,"avions":18,"types":{"AT76":101,"B738":22,"E190":16,"B744":4,"A21N":2,"A333":1},"routes":[["SGN","KHH",1,1],["TSA","TPE",1,1],["TSA","MZG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

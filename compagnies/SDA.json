@@ -1,0 +1,1 @@
+{"code":"SDA","nom":"St. Andrews Airways","iata":"","pays":"Canada","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":55,"avions":3,"types":{"C208":55},"routes":[["BHE","WLG",10,2],["NSN","WLG",10,2],["WLG","NSN",9,2],["WLG","BHE",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

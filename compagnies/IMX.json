@@ -1,0 +1,1 @@
+{"code":"IMX","nom":"Zimex Aviation","iata":"C4","pays":"Switzerland","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":7,"avions":3,"types":{"AT72":5,"AT45":2},"routes":[["DUB","BHX",1,1],["BSL","ZAZ",1,1],["ZAZ","BSL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

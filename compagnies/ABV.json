@@ -1,0 +1,1 @@
+{"code":"ABV","nom":"Antrak Air","iata":"04","pays":"Ghana","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":8,"avions":2,"types":{"B738":5,"AT75":3},"routes":[["CDG","EMA",2,2],["EMA","MAN",2,2],["BFS","EMA",2,2],["MAN","CDG",1,1],["EMA","BFS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

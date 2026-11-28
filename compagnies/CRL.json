@@ -1,0 +1,1 @@
+{"code":"CRL","nom":"Corsairfly","iata":"SS","pays":"France","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":21,"avions":7,"types":{"A339":21},"routes":[["ORY","PTP",2,2],["MRS","TLS",1,1],["TLS","MRS",1,1],["ORY","FDF",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,0 +1,1 @@
+{"code":"PRE","nom":"Precision Airlines","iata":"","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":5,"avions":2,"types":{"LJ45":3,"BE20":2},"routes":[["SLC","SJC",1,1],["SJC","SFO",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

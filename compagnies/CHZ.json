@@ -1,0 +1,1 @@
+{"code":"CHZ","nom":"Cherline","iata":"","pays":"Russia","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":12,"avions":4,"types":{"B763":6,"GL5T":5,"B77W":1},"routes":[["CDG","DWC",2,2],["TLV","LGG",2,2],["DWC","CDG",2,2],["LGG","TLV",1,1],["CGN","TLV",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

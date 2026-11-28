@@ -1,0 +1,1 @@
+{"code":"PAC","nom":"Polar Air Cargo","iata":"PO","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":9,"avions":2,"types":{"B77L":9},"routes":[["ANC","CVG",1,1],["ICN","ANC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

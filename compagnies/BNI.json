@@ -1,0 +1,1 @@
+{"code":"BNI","nom":"Alberni Airways","iata":"","pays":"Canada","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":9,"avions":5,"types":{"P06T":4,"C25A":3,"C525":1,"P208":1},"routes":[["BOH","FRA",1,1],["FRA","MUC",1,1],["MUC","AMS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

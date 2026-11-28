@@ -1,0 +1,1 @@
+{"code":"CVA","nom":"Air Chathams","iata":"CV","pays":"New Zealand","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":23,"avions":5,"types":{"SF34":21,"AT75":2},"routes":[["WAG","AKL",6,2],["AKL","WAG",5,2],["WHK","AKL",2,2],["CHC","WLG",1,1],["AKL","WHK",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

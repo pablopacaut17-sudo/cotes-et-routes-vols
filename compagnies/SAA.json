@@ -1,0 +1,1 @@
+{"code":"SAA","nom":"South African Airways","iata":"SA","pays":"South Africa","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":105,"avions":16,"types":{"A320":75,"A343":10,"B350":10,"GLEX":6,"A333":4},"routes":[["CPT","JNB",5,2],["JNB","CPT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

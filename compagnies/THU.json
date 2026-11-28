@@ -1,0 +1,1 @@
+{"code":"THU","nom":"Thunder Airlines","iata":"","pays":"Canada","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":19,"avions":4,"types":{"MU2":19},"routes":[["YQT","YXL",4,2],["YXL","YQT",3,2],["YXL","YWG",1,1],["YWG","YQT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,0 +1,1 @@
+{"code":"LNE","nom":"Aerolane","iata":"XL","pays":"Ecuador","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":68,"avions":18,"types":{"A319":40,"B763":15,"A320":7,"A20N":6},"routes":[["JFK","LIM",2,2],["LIM","MIA",2,2],["MIA","LIM",1,1],["MIA","PTY",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

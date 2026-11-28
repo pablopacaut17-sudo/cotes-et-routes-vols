@@ -1,0 +1,1 @@
+{"code":"HYS","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":23,"avions":5,"types":{"A320":20,"A21N":3},"routes":[["CLJ","OTP",3,2],["OTP","TSR",3,2],["TSR","OTP",3,2],["OTP","CLJ",3,2],["OTP","OMR",2,2],["OMR","OTP",2,2],["OTP","DUB",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

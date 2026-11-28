@@ -1,0 +1,1 @@
+{"code":"ERU","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":123,"avions":69,"types":{"C172":94,"DA42":12,"DA40":1},"routes":[["DAB","GNV",2,1],["GNV","DAB",2,1],["DAB","PIE",1,1],["DAB","SRQ",1,1],["PIE","DAB",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

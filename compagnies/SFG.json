@@ -1,0 +1,1 @@
+{"code":"SFG","nom":"Sun Freight Logistics","iata":"","pays":"Thailand","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":6,"avions":3,"types":{"E55P":6},"routes":[["TRN","FRA",1,1],["BER","DTM",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

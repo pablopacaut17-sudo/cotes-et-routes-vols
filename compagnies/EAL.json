@@ -1,0 +1,1 @@
+{"code":"EAL","nom":"European Air Express","iata":"EA","pays":"Germany","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":6,"avions":2,"types":{"B763":4,"B772":2},"routes":[["BGR","AUS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

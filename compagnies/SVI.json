@@ -1,0 +1,1 @@
+{"code":"SVI","nom":"Servicios De Transporte Aereo","iata":"","pays":"Mexico","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":23,"avions":4,"types":{"A321":12,"A320":6},"routes":[["POZ","GDN",1,1],["RIX","RZE",1,1],["RKT","SHJ",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

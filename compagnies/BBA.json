@@ -1,0 +1,1 @@
+{"code":"BBA","nom":"Bannert Air","iata":"","pays":"Austria","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":10,"avions":4,"types":{"B06":2,"GLEX":2,"HUSK":2,"GYRO":1},"routes":[["XSP","KIX",1,1],["KIX","YUL",1,1],["YYZ","YUL",1,1],["YUL","BTV",1,1],["BTV","ICT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

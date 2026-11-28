@@ -1,0 +1,1 @@
+{"code":"SIL","nom":"Servicios Aeronauticos Integrales","iata":"","pays":"Mexico","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":5,"avions":1,"types":{"AT75":5},"routes":[["ANC","HOM",2,2],["HOM","ANC",2,2]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

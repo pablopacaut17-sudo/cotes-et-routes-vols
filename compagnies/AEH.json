@@ -1,0 +1,1 @@
+{"code":"AEH","nom":"Aviaexpress","iata":"RX","pays":"Hungary","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":13,"avions":5,"types":{"E145":11,"AT72":2},"routes":[["TRN","MST",1,1],["CDG","ETZ",1,1],["MST","SXB",1,1],["ETZ","LIL",1,1],["LIL","TUF",1,1],["TUF","ETZ",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

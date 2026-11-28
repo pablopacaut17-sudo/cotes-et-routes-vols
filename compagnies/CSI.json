@@ -1,0 +1,1 @@
+{"code":"CSI","nom":"Central Skyport","iata":"","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":42,"avions":7,"types":{"BE20":20,"HROC":12,"BE30":7,"B190":3},"routes":[["ABQ","AMA",1,1],["FLL","DJT",1,1],["AMA","ABQ",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

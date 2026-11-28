@@ -1,0 +1,1 @@
+{"code":"VCG","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":5,"avions":2,"types":{"C25M":3,"GLEX":2},"routes":[["LTN","LBA",1,1],["LBA","BDA",1,1],["LPL","SNN",1,1],["SNN","LBA",1,1],["LBA","LPL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,0 +1,1 @@
+{"code":"CNF","nom":"Canaryfly","iata":"","pays":"Spain","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":55,"avions":4,"types":{"AT75":55},"routes":[["ACE","LPA",10,2],["TFN","LPA",6,2],["FUE","LPA",4,2],["TFN","ACE",3,2],["ACE","TFN",3,2],["TFN","FUE",2,1],["FUE","TFN",2,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,0 +1,1 @@
+{"code":"TJS","nom":"Tyrolean Jet Service","iata":"","pays":"Austria","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":6,"avions":1,"types":{"C25M":6},"routes":[["NUE","AAR",1,1],["AAR","NUE",1,1],["NUE","BER",1,1],["BER","BZO",1,1],["BZO","LIN",1,1],["LIN","VIE",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

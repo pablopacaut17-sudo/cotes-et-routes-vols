@@ -1,0 +1,1 @@
+{"code":"RVP","nom":"Air VIP","iata":"","pays":"Portugal","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":21,"avions":11,"types":{"P208":5,"P28A":4,"C152":2,"PC6T":1,"DA42":1,"C208":1},"routes":[["BGC","CAT",2,2],["CAT","BGC",1,1],["CAT","VRL",1,1],["VRL","BGC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

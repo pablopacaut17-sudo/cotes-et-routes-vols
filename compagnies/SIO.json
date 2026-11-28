@@ -1,0 +1,1 @@
+{"code":"SIO","nom":"Sirio","iata":"","pays":"Italy","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":11,"avions":6,"types":{"F2TH":4,"GLF5":3,"FA7X":2,"GLEX":1,"GL5T":1},"routes":[["CIA","LIN",1,1],["LIN","TSF",1,1],["RMI","LIN",1,1],["LIN","BLQ",1,1],["LIN","AOI",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

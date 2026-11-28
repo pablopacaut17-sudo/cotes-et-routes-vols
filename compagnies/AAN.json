@@ -1,0 +1,1 @@
+{"code":"AAN","nom":"Amsterdam Airlines","iata":"WD","pays":"Netherlands","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":11,"avions":4,"types":{"E55P":11},"routes":[["GVA","ANR",1,1],["NCE","RMU",1,1],["DUB","AGP",1,1],["ANR","AGP",1,1],["AGP","BHX",1,1],["AGP","NCE",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,0 +1,1 @@
+{"code":"TPA","nom":"TAMPA","iata":"QT","pays":"Colombia","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":46,"avions":9,"types":{"A332":42,"A333":4},"routes":[["MIA","LIM",1,1],["EZE","VCP",1,1],["LIM","MIA",1,1],["MIA","FLN",1,1],["MIA","VCP",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,0 +1,1 @@
+{"code":"BVN","nom":"Baron Aviation Services","iata":"","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":27,"avions":15,"types":{"C208":25},"routes":[["LBB","ABI",4,1],["ABI","LBB",2,1],["AUS","SJT",2,1],["SJT","AUS",1,1],["SJT","MAF",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

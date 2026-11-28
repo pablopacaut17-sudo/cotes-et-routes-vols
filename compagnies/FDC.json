@@ -1,0 +1,1 @@
+{"code":"FDC","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":12,"avions":2,"types":{"BE20":12},"routes":[["CHC","NSN",2,1],["NSN","WLG",2,1],["BHE","CHC",1,1],["WLG","NSN",1,1],["CHC","NPL",1,1],["NPL","CHC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

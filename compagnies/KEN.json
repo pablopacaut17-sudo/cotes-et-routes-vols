@@ -1,0 +1,1 @@
+{"code":"KEN","nom":"Kenmore Air","iata":"M5","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":8,"avions":3,"types":{"C208":6,"PC12":2},"routes":[["ESD","BFI",1,1],["FRD","BFI",1,1],["BFI","PAE",1,1],["BFI","FRD",1,1],["PAE","FRD",1,1],["BFI","ESD",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

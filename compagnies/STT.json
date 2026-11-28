@@ -1,0 +1,1 @@
+{"code":"STT","nom":"Air St. Thomas","iata":"","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":78,"avions":6,"types":{"C408":38,"PC12":32},"routes":[["HNL","LNY",29,2],["LNY","HNL",22,2],["HNL","MKK",2,2],["MKK","HNL",2,2]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

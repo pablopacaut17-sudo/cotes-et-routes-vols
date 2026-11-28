@@ -1,0 +1,1 @@
+{"code":"AMB","nom":"Deutsche Rettungsflugwacht","iata":"1I","pays":"Germany","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":8,"avions":2,"types":{"LJ35":5,"C680":3},"routes":[["FKB","TIA",1,1],["TIA","CIA",1,1],["FKB","CAG",1,1],["ALC","AMS",1,1],["AMS","FKB",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

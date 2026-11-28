@@ -1,0 +1,1 @@
+{"code":"VDA","nom":"Volga-Dnepr Airlines","iata":"VI","pays":"Russia","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":10,"avions":5,"types":{"IL76":8,"A124":2},"routes":[["CCU","OVB",1,1],["OVB","XIY",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

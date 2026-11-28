@@ -1,0 +1,1 @@
+{"code":"BID","nom":"Binair","iata":"","pays":"Germany","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":8,"avions":2,"types":{"SW4":8},"routes":[["LPL","AGP",1,1],["OST","GRO",1,1],["AGP","ZAZ",1,1],["GRO","FMO",1,1],["FMO","BHX",1,1],["ZAZ","BGY",1,1],["BGY","BHX",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,0 +1,1 @@
+{"code":"WGN","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":10,"avions":4,"types":{"B744":8,"MD11":2},"routes":[["ANC","MIA",1,1],["ANC","ORD",1,1],["ORD","ANC",1,1],["ANC","LAX",1,1],["LAX","ICN",1,1],["ORF","LCK",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

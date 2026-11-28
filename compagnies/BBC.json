@@ -1,0 +1,1 @@
+{"code":"BBC","nom":"Biman Bangladesh Airlines","iata":"BG","pays":"Bangladesh","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":55,"avions":16,"types":{"B738":15,"B788":13,"B77W":11,"B789":9,"DH8D":7},"routes":[["FCO","YYZ",1,1],["SIN","KUL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

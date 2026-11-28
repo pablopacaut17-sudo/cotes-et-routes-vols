@@ -1,0 +1,1 @@
+{"code":"ICL","nom":"CAL Cargo Air Lines","iata":"5C","pays":"Israel","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":15,"avions":5,"types":{"B744":9,"B77W":4,"GL5T":1},"routes":[["TLV","HKG",3,2],["JFK","TLV",1,1],["LGG","JFK",1,1],["HKG","DWC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

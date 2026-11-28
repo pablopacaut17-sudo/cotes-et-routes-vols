@@ -1,0 +1,1 @@
+{"code":"LJY","nom":"L J Aviation","iata":"","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":10,"avions":4,"types":{"CL35":3,"GLF5":3,"CL30":2,"C25C":2},"routes":[["LBE","PIT",1,1],["LBE","MCO",1,1],["LBE","AVL",1,1],["AVL","LBE",1,1],["CHO","LBE",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

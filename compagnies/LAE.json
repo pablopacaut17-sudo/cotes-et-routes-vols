@@ -1,0 +1,1 @@
+{"code":"LAE","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":32,"avions":10,"types":{"B763":32},"routes":[["MCO","MIA",2,1],["MIA","VCP",1,1],["LAX","SEA",1,1],["SEA","MIA",1,1],["MIA","GRU",1,1],["SCL","MIA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

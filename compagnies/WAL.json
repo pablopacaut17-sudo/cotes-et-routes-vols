@@ -1,0 +1,1 @@
+{"code":"WAL","nom":"Western Airlines","iata":"WA","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":14,"avions":3,"types":{"A320":7,"MD83":7},"routes":[["TPA","MIA",2,2],["MIA","TPA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

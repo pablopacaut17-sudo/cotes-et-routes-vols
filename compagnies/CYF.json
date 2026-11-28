@@ -1,0 +1,1 @@
+{"code":"CYF","nom":"Company Flight","iata":"","pays":"Denmark","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":9,"avions":2,"types":{"A320":2},"routes":[["TLV","PRG",3,2],["PRG","TLV",3,2],["TLV","LCA",2,2],["LCA","TLV",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

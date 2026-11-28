@@ -1,0 +1,1 @@
+{"code":"CCK","nom":"Flight Trac","iata":"","pays":"United States","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":14,"avions":5,"types":{"F2TH":6,"GLF4":4},"routes":[["OPF","TEB",1,1],["TEB","CMH",1,1],["CMH","TEB",1,1],["DAL","LAX",1,1],["TEB","HPN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

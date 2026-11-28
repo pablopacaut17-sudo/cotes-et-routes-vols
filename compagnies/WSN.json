@@ -1,0 +1,1 @@
+{"code":"WSN","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":50,"avions":9,"types":{"BE30":31,"J328":12,"B350":6,"CL30":1},"routes":[["HHR","OAK",1,1],["PHX","SNA",1,1],["SNA","STS",1,1],["HHR","LAS",1,1],["LAS","HHR",1,1],["HHR","CLD",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

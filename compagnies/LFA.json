@@ -1,0 +1,1 @@
+{"code":"LFA","nom":"Air Alfa","iata":"","pays":"Turkey","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":121,"avions":59,"types":{"P28A":70,"C172":29,"PA44":20,"H60":1},"routes":[["SFB","JAX",1,1],["JAX","SFB",1,1],["SFB","GNV",1,1],["GNV","SFB",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

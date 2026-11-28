@@ -1,0 +1,1 @@
+{"code":"SDR","nom":"City Airline","iata":"CF","pays":"Sweden","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":15,"avions":4,"types":{"A320":15},"routes":[["BRE","LPA",1,1],["BER","LPA",1,1],["STR","BER",1,1],["BER","PMI",1,1],["LEJ","BER",1,1],["BER","STR",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

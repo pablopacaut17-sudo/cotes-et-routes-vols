@@ -1,0 +1,1 @@
+{"code":"CRQ","nom":"Air Creebec","iata":"","pays":"Canada","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":45,"avions":12,"types":{"DH8A":30,"DH8C":5,"C195":4},"routes":[["YBG","YUL",4,2],["YUL","YBG",4,2],["YHZ","YUL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

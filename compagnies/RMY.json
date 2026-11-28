@@ -1,0 +1,1 @@
+{"code":"RMY","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":27,"avions":6,"types":{"B762":15,"A321":12},"routes":[["KUL","HKG",3,2],["HKG","KUL",3,2],["KUL","BKI",3,2],["BKI","HKG",2,2],["BKI","KUL",1,1],["KUL","SIN",1,1],["SIN","KUL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

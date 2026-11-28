@@ -1,0 +1,1 @@
+{"code":"CPI","nom":"CAI","iata":"","pays":"Italy","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":7,"avions":2,"types":{"GA6C":4,"F900":3},"routes":[["CIA","TRS",1,1],["TRS","BLQ",1,1],["BLQ","CIA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

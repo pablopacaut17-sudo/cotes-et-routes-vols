@@ -1,0 +1,1 @@
+{"code":"CWA","nom":"Canadian Western Airlines","iata":"W2","pays":"Canada","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":56,"avions":10,"types":{"BE20":33,"B350":8,"B212":4,"C208":3},"routes":[["YEG","YMM",1,1],["YEG","YYC",1,1],["YYC","YEG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

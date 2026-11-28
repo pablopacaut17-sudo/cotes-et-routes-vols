@@ -1,0 +1,1 @@
+{"code":"AVA","nom":"Avianca - Aerovias Nacionales de Colombia","iata":"AV","pays":"AVIANCA","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":664,"avions":117,"types":{"A320":354,"A20N":193,"B788":48,"A319":45,"A332":6,"A333":5},"routes":[["TPA","MIA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
