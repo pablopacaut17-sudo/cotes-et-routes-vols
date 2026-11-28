@@ -41,6 +41,6 @@ jobs:
           for essai in 1 2 3 4 5; do
             if git push; then exit 0; fi
             sleep 20
-            git pull -q --rebase origin main || git rebase --abort
+            git pull -q --rebase -X theirs origin main || git rebase --abort  # fichiers calculés : la version de ce passage gagne
           done
           exit 1
