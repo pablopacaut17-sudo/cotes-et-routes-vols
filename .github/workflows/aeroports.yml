@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "robot-cotes-et-routes"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A aeroports
+          git add -A aeroports compagnies
           if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
           git commit -qm "Horaires constatés par aéroport : $(python3 -c 'import json;print(json.load(open("aeroports/index.json"))["maj"])')"
           for essai in 1 2 3 4 5; do

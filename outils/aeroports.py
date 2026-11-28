@@ -94,3 +94,42 @@ for a in set(types):
 (out / "index.json").write_text(json.dumps({"maj": hier, "jours": len(J), "aeroports": index}, separators=(",", ":")), encoding="utf-8")
 taille = sum(p.stat().st_size for p in out.glob("*.json"))
 print(f"{len(index)} aéroports, {taille / 1e6:.1f} Mo, période {J[0]} → {J[-1]} ({len(J)} jours)")
+
+# ---- Compagnies : lignes exploitées (d'après l'indicatif radio : 3 lettres OACI de la compagnie + numéro) ----
+import csv, io, re
+NOMS = {}
+try:
+    with urllib.request.urlopen("https://raw.githubusercontent.com/jpatokal/openflights/master/data/airlines.dat", timeout=60) as r:
+        for row in csv.reader(io.StringIO(r.read().decode("utf-8", "replace"))):
+            if len(row) >= 8 and re.fullmatch(r"[A-Z]{3}", row[4] or ""):
+                if row[4] not in NOMS or row[7] == "Y":  # base OpenFlights (ODbL) : nom, IATA, pays ; les compagnies actives d'abord
+                    NOMS[row[4]] = [row[1], row[3] if re.fullmatch(r"[A-Z0-9]{2}", row[3] or "") else "", row[6]]
+except Exception as e:
+    print("Noms des compagnies indisponibles :", e)
+RX = re.compile(r"^([A-Z]{3})\d")
+CP = collections.defaultdict(lambda: {"routes": collections.Counter(), "jours": collections.defaultdict(set), "types": collections.Counter(), "avions": set(), "n": 0})
+for f, j in zip(F, J):
+    d = json.load(gzip.open(f)); c = d["champs"]
+    iR, iT, iI, iD, iA = (c.index(k) for k in ("immatriculation", "type", "indicatif", "depart", "arrivee"))
+    for v in d["vols"]:
+        m = RX.match((v[iI] or "").strip())
+        if not m: continue
+        x = CP[m.group(1)]; x["n"] += 1
+        if v[iT]: x["types"][v[iT]] += 1
+        if v[iR]: x["avions"].add(v[iR])
+        if v[iD] and v[iA] and v[iD] != v[iA]:
+            x["routes"][(v[iD], v[iA])] += 1; x["jours"][(v[iD], v[iA])].add(j)
+oc = pathlib.Path("compagnies"); oc.mkdir(exist_ok=True)
+for p in oc.glob("*.json"): p.unlink()
+idx = {}
+for k, x in CP.items():
+    if x["n"] < 5: continue
+    nom = NOMS.get(k, ["", "", ""])
+    routes = [[a, b, n, len(x["jours"][(a, b)])] for (a, b), n in x["routes"].most_common()]
+    doc = {"code": k, "nom": nom[0], "iata": nom[1], "pays": nom[2], "maj": hier, "jours": len(J), "periode": [J[0], J[-1]], "vols": x["n"],
+           "avions": len(x["avions"]), "types": dict(x["types"].most_common(20)), "routes": routes[:1500],
+           "source": "ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+    (oc / (k + ".json")).write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    idx[k] = [nom[0], nom[1], x["n"]]
+(oc / "index.json").write_text(json.dumps({"maj": hier, "compagnies": idx}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+print(f"{len(idx)} compagnies, {sum(p.stat().st_size for p in oc.glob('*.json')) / 1e6:.1f} Mo")
