@@ -106,6 +106,25 @@ try:
                     NOMS[row[4]] = [row[1], row[3] if re.fullmatch(r"[A-Z0-9]{2}", row[3] or "") else "", row[6]]
 except Exception as e:
     print("Noms des compagnies indisponibles :", e)
+# Noms actuels des filiales (absents ou périmés dans OpenFlights, qui date de 2014 environ)
+NOMS.update({"EJU": ["easyJet Europe", "EC", "Austria"], "EZS": ["easyJet Switzerland", "DS", "Switzerland"],
+             "RUK": ["Ryanair UK", "RK", "United Kingdom"], "MAY": ["Malta Air", "AL", "Malta"], "LDM": ["Lauda Europe", "", "Malta"],
+             "RYS": ["Buzz", "", "Poland"], "WUK": ["Wizz Air UK", "W9", "United Kingdom"], "WMT": ["Wizz Air Malta", "W4", "Malta"],
+             "EWE": ["Eurowings Europe", "", "Austria"], "NOZ": ["Norwegian Air Shuttle", "DY", "Norway"],
+             "NSZ": ["Norwegian Air Sweden", "D8", "Sweden"], "TOM": ["TUI Airways", "BY", "United Kingdom"],
+             "JAF": ["TUI fly Belgium", "TB", "Belgium"], "TUI": ["TUIfly", "X3", "Germany"], "TFL": ["TUI fly Netherlands", "OR", "Netherlands"],
+             "HOP": ["HOP!", "A5", "France"], "CLH": ["Lufthansa CityLine", "CL", "Germany"]})
+# Groupes : une même marque exploitée par plusieurs certificats (« easyJet » = EZY + EJU + EZS)
+GROUPES = {"G-EASYJET": ("easyJet (avec ses filiales)", ["EZY", "EJU", "EZS"]),
+           "G-TRANSAVIA": ("Transavia (France et Pays-Bas)", ["TVF", "TRA"]),
+           "G-RYANAIR": ("Ryanair (avec ses filiales)", ["RYR", "RUK", "MAY", "LDM", "RYS"]),
+           "G-WIZZ": ("Wizz Air (avec ses filiales)", ["WZZ", "WUK", "WMT", "WAZ"]),
+           "G-EUROWINGS": ("Eurowings (avec ses filiales)", ["EWG", "EWE", "EWL"]),
+           "G-NORWEGIAN": ("Norwegian (avec ses filiales)", ["NOZ", "NSZ"]),
+           "G-TUI": ("TUI (toutes ses compagnies)", ["TOM", "JAF", "TUI", "BLX", "TFL"]),
+           "G-BA": ("British Airways (avec BA CityFlyer)", ["BAW", "SHT", "CFE"]),
+           "G-LUFTHANSA": ("Lufthansa (avec Lufthansa CityLine)", ["DLH", "CLH"]),
+           "G-AIRFRANCE": ("Air France (avec HOP!)", ["AFR", "HOP"])}
 RX = re.compile(r"^([A-Z]{3})\d")
 CP = collections.defaultdict(lambda: {"routes": collections.Counter(), "jours": collections.defaultdict(set), "types": collections.Counter(), "avions": set(), "n": 0})
 for f, j in zip(F, J):
@@ -131,5 +150,18 @@ for k, x in CP.items():
            "source": "ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
     (oc / (k + ".json")).write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     idx[k] = [nom[0], nom[1], x["n"]]
+for g, (nom_g, membres) in GROUPES.items():
+    ms = [m for m in membres if m in idx]
+    if len(ms) < 2: continue
+    rt, jr, ty, av, n = collections.Counter(), collections.defaultdict(set), collections.Counter(), set(), 0
+    for m in ms:
+        x = CP[m]; n += x["n"]; ty.update(x["types"]); av |= x["avions"]; rt.update(x["routes"])
+        for k_, js in x["jours"].items(): jr[k_] |= js
+    routes = [[a, b, c_, len(jr[(a, b)])] for (a, b), c_ in rt.most_common()]
+    doc = {"code": g, "nom": nom_g, "iata": "", "pays": "", "membres": [[m, NOMS.get(m, [m])[0] or m] for m in ms], "maj": hier, "jours": len(J),
+           "periode": [J[0], J[-1]], "vols": n, "avions": len(av), "types": dict(ty.most_common(20)), "routes": routes[:1500],
+           "source": "ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+    (oc / (g + ".json")).write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    idx[g] = [nom_g, "", n]
 (oc / "index.json").write_text(json.dumps({"maj": hier, "compagnies": idx}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print(f"{len(idx)} compagnies, {sum(p.stat().st_size for p in oc.glob('*.json')) / 1e6:.1f} Mo")
