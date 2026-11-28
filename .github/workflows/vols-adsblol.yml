@@ -120,7 +120,7 @@ jobs:
           fm.write_text(json.dumps(m, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
           # Vols détaillés gardés jusqu'à 900 Mo : les journées les plus anciennes partent les premières
           anciens = sorted(D.glob("????-??-??.json.gz"))  # (ne pas réutiliser « fichiers », qui compte les fichiers d'avions lus)
-          while anciens and sum(f.stat().st_size for f in anciens) > 900 * 1024 * 1024:
+          while anciens and sum(f.stat().st_size for f in anciens) > 750 * 1024 * 1024:  # 750 Mo : laisse la place aux horaires par aéroport (aeroports/)
               anciens.pop(0).unlink()
           jours = sorted(f.name[:10] for f in D.glob("????-??-??.json.gz"))
           (pathlib.Path("index.json")).write_text(json.dumps({"jours": jours, "source": "ADSB.lol (ODbL 1.0)"}, separators=(",", ":")), encoding="utf-8")
