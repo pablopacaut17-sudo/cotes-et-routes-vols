@@ -1,0 +1,1 @@
+{"code":"FCE","nom":"Flycolumbia","iata":"","pays":"Spain","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":5,"avions":2,"types":{"BE9T":3,"BE20":2},"routes":[["TYS","ECP",1,1],["ECP","CHS",1,1],["TYS","PIT",1,1],["CHS","TYS",1,1],["PIT","TYS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

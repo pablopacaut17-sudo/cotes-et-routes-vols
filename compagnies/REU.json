@@ -1,1 +1,1 @@
-{"code":"REU","nom":"Air Austral","iata":"UU","pays":"France","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":10,"avions":6,"types":{"B77W":5,"B788":3,"B738":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"REU","nom":"Air Austral","iata":"UU","pays":"France","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":18,"avions":6,"types":{"B77W":10,"B788":6,"B738":2},"routes":[["NBO","CDG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"OEY","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":13,"avions":4,"types":{"B738":5,"B733":4,"AT76":4},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"OEY","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":17,"avions":4,"types":{"B733":7,"B738":6,"AT76":4},"routes":[["BTH","CGK",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

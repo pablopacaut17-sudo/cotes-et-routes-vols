@@ -1,1 +1,1 @@
-{"code":"TOG","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":6,"avions":3,"types":{"G150":3,"BE20":3},"routes":[["SFO","ATL",1,1],["FAT","LAS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"TOG","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":10,"avions":4,"types":{"BE20":6,"G150":3,"C560":1},"routes":[["SFO","ATL",1,1],["FAT","LAS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"KHV","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":25,"avions":6,"types":{"A320":10,"AT76":8,"AT72":4,"A321":3},"routes":[["SGN","BKK",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"KHV","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":41,"avions":6,"types":{"A320":15,"AT76":14,"AT72":7,"A321":5},"routes":[["SGN","BKK",2,2]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

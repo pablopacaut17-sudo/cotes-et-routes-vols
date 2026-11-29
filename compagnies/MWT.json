@@ -1,0 +1,1 @@
+{"code":"MWT","nom":"Midwest Aviation Division","iata":"","pays":"United States","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":5,"avions":2,"types":{"C650":4,"BE20":1},"routes":[["FSD","STS",1,1],["STS","LSE",1,1],["LSE","FSD",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

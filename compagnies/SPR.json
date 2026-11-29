@@ -1,1 +1,1 @@
-{"code":"SPR","nom":"Provincial Airlines","iata":"","pays":"Canada","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":9,"avions":2,"types":{"B350":5,"B190":4},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"SPR","nom":"Provincial Airlines","iata":"","pays":"Canada","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":15,"avions":4,"types":{"B350":8,"B190":6,"DH8A":1},"routes":[["YHZ","YYT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

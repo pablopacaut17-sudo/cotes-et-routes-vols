@@ -1,1 +1,1 @@
-{"code":"EAU","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":5,"avions":4,"types":{"GL5T":2,"GL7T":1,"GLF6":1,"CL60":1},"routes":[["NCE","PRG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"EAU","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":7,"avions":5,"types":{"GL5T":3,"CL60":2,"GL7T":1,"GLF6":1},"routes":[["NCE","PRG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

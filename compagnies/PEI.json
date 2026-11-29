@@ -1,1 +1,1 @@
-{"code":"PEI","nom":"Panamedia","iata":"","pays":"Spain","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":6,"avions":2,"types":{"SIRA":6},"routes":[["VLC","CDT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"PEI","nom":"Panamedia","iata":"","pays":"Spain","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":10,"avions":2,"types":{"SIRA":10},"routes":[["VLC","CDT",3,2],["CDT","VLC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

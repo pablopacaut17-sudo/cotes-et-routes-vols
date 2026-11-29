@@ -1,0 +1,1 @@
+{"code":"ATJ","nom":"Air Traffic GmbH","iata":"","pays":"Germany","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":7,"avions":2,"types":{"E550":7},"routes":[["WAW","LCA",1,1],["LCA","WAW",1,1],["WAW","RIX",1,1],["RIX","GVA",1,1],["GVA","SNN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"DAP","nom":"Aerovias DAP","iata":"","pays":"Chile","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":9,"avions":4,"types":{"E190":5,"RJ1H":2,"RJ85":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"DAP","nom":"Aerovias DAP","iata":"","pays":"Chile","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":11,"avions":4,"types":{"E190":5,"RJ85":3,"RJ1H":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"RLI","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":5,"avions":2,"types":{"C25B":3,"B350":2},"routes":[["TEB","EWB",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"RLI","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":11,"avions":3,"types":{"C25B":6,"B350":5},"routes":[["TEB","EWB",1,1],["PVD","PIE",1,1],["PIE","SRQ",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

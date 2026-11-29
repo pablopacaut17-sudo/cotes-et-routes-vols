@@ -1,1 +1,1 @@
-{"code":"FKH","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":9,"avions":3,"types":{"B763":5,"B753":2,"B738":2},"routes":[["RIX","HKG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"FKH","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":13,"avions":3,"types":{"B763":7,"B753":3,"B738":3},"routes":[["RIX","HKG",1,1],["KWI","HKG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

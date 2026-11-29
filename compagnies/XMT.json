@@ -1,0 +1,1 @@
+{"code":"XMT","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":5,"avions":2,"types":{"E50P":4,"BE40":1},"routes":[["PRG","PEG",1,1],["PEG","PMF",1,1],["PMF","LIN",1,1],["LIN","VLC",1,1],["NCE","GVA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

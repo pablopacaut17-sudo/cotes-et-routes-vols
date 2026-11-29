@@ -1,1 +1,1 @@
-{"code":"JCO","nom":"","iata":"","pays":"","maj":"2026-11-27","jours":2,"periode":["2026-11-26","2026-11-27"],"vols":8,"avions":4,"types":{"GL7T":5,"GL5T":2,"GLEX":1},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"JCO","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":13,"avions":6,"types":{"GL7T":5,"GLEX":4,"GL5T":2,"FA7X":1},"routes":[["GCI","LHR",1,1],["LTN","MIA",1,1],["LHR","STN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
