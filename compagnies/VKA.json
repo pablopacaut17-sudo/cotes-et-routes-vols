@@ -1,1 +1,1 @@
-{"code":"VKA","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":9,"avions":2,"types":{"AN26":9},"routes":[["DOH","KWI",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"VKA","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":11,"avions":3,"types":{"AN26":11},"routes":[["DOH","KWI",1,1],["KEF","LPL",1,1],["LPL","OST",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

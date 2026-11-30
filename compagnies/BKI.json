@@ -1,1 +1,1 @@
-{"code":"BKI","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":7,"avions":3,"types":{"CL35":4,"GLEX":3},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BKI","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":11,"avions":3,"types":{"GLEX":7,"CL35":4},"routes":[["DWC","DOH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

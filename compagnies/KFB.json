@@ -1,1 +1,1 @@
-{"code":"KFB","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":8,"avions":5,"types":{"GLF4":4,"GLF5":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"KFB","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":17,"avions":9,"types":{"GLF4":9,"GLF5":3},"routes":[["CLL","HPN",1,1],["IAD","SJC",1,1],["SNA","SBD",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

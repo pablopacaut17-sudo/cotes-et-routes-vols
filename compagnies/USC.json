@@ -1,0 +1,1 @@
+{"code":"USC","nom":"US Check Airlines","iata":"","pays":"United States","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":15,"avions":4,"types":{"LJ35":15},"routes":[["LCK","BED",3,2],["BED","LCK",2,1],["BED","CLT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"APO","nom":"Aeropro","iata":"","pays":"Canada","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":14,"avions":3,"types":{"B772":10,"E295":4},"routes":[["BJL","DSS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"APO","nom":"Aeropro","iata":"","pays":"Canada","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":19,"avions":4,"types":{"B772":13,"E295":4,"B773":2},"routes":[["BJL","DSS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

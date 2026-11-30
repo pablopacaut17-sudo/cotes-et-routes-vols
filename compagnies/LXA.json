@@ -1,0 +1,1 @@
+{"code":"LXA","nom":"Luxaviation","iata":"","pays":"Luxembourg","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":7,"avions":3,"types":{"GLF5":3,"F900":2,"FA8X":2},"routes":[["OTP","TSR",1,1],["TSR","OTP",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

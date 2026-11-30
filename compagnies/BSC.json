@@ -1,1 +1,1 @@
-{"code":"BSC","nom":"Bistair - Fez","iata":"","pays":"Kyrgyzstan","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":5,"avions":2,"types":{"B742":5},"routes":[["AUH","SHJ",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BSC","nom":"Bistair - Fez","iata":"","pays":"Kyrgyzstan","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":6,"avions":2,"types":{"B742":6},"routes":[["AUH","SHJ",1,1],["FJR","AUH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

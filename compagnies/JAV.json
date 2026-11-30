@@ -1,1 +1,1 @@
-{"code":"JAV","nom":"Jordan Aviation","iata":"R5","pays":"Jordan","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":8,"avions":1,"types":{"B733":7},"routes":[["IST","AMM",2,2]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"JAV","nom":"Jordan Aviation","iata":"R5","pays":"Jordan","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":11,"avions":1,"types":{"B733":7},"routes":[["IST","AMM",3,3],["AMM","IST",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

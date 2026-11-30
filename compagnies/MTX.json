@@ -1,0 +1,1 @@
+{"code":"MTX","nom":"Multi Taxi","iata":"","pays":"Mexico","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":8,"avions":7,"types":{"CRJ9":5,"CRJ7":2},"routes":[["CVG","PHL",3,2],["CAK","DCA",1,1],["DFW","DSM",1,1],["CAK","CLT",1,1],["CVG","DCA",1,1],["CMH","DCA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"DHR","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":12,"avions":4,"types":{"LJ45":6,"C750":4,"LJ40":2},"routes":[["OPF","DSI",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"DHR","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":19,"avions":4,"types":{"LJ45":11,"C750":6,"LJ40":2},"routes":[["OPF","DSI",1,1],["DSI","LIT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

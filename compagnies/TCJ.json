@@ -1,1 +1,1 @@
-{"code":"TCJ","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":6,"avions":1,"types":{"GLF6":4},"routes":[["XSP","KIX",1,1],["GLA","HKG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"TCJ","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":7,"avions":2,"types":{"GLF6":4,"GL7T":1},"routes":[["XSP","KIX",1,1],["GLA","HKG",1,1],["BED","HVN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

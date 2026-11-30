@@ -1,0 +1,1 @@
+{"code":"RSJ","nom":"RusJet","iata":"","pays":"Russia","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":9,"avions":4,"types":{"GL5T":4,"GLEX":2,"F900":1},"routes":[["DOH","MCT",1,1],["MCT","DOH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

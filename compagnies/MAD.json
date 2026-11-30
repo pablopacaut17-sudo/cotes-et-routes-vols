@@ -1,0 +1,1 @@
+{"code":"MAD","nom":"Maple Air Services","iata":"","pays":"Canada","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":11,"avions":2,"types":{"C56X":6,"C25B":3},"routes":[["JAX","TPA",1,1],["TPA","JAX",1,1],["JAX","SAV",1,1],["SAV","HPN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

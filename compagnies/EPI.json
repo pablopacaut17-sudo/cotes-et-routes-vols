@@ -1,1 +1,1 @@
-{"code":"EPI","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":127,"avions":29,"types":{"C172":93,"PA44":8,"C182":5,"P06T":1},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"EPI","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":191,"avions":31,"types":{"C172":145,"PA44":14,"C182":7,"P06T":1},"routes":[["TUS","CLD",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

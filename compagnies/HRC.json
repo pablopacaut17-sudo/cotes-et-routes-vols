@@ -1,1 +1,1 @@
-{"code":"HRC","nom":"","iata":"","pays":"","maj":"2026-11-28","jours":3,"periode":["2026-11-26","2026-11-28"],"vols":10,"avions":4,"types":{"FA50":8,"F900":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"HRC","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":15,"avions":4,"types":{"FA50":13,"F900":2},"routes":[["HOU","LFT",1,1],["LFT","HOU",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
