@@ -1,0 +1,1 @@
+{"code":"FLT","nom":"Flightline","iata":"B5","pays":"United Kingdom","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":7,"avions":3,"types":{"BE30":5,"PRM1":2},"routes":[["YXE","YYC",1,1],["YYC","YXE",1,1],["BGM","HVN",1,1],["HVN","IAD",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

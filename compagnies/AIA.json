@@ -1,1 +1,1 @@
-{"code":"AIA","nom":"Avies","iata":"U3","pays":"Estonia","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":10,"avions":1,"types":{"E145":10},"routes":[["PUF","ORY",5,3],["ORY","PUF",5,3]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"AIA","nom":"Avies","iata":"U3","pays":"Estonia","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":14,"avions":1,"types":{"E145":14},"routes":[["PUF","ORY",7,4],["ORY","PUF",7,4]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

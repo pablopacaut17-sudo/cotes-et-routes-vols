@@ -1,1 +1,1 @@
-{"code":"JLG","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":8,"avions":3,"types":{"LJ45":5,"H25B":2,"BE9L":1},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"JLG","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":17,"avions":5,"types":{"LJ45":8,"H25B":5,"SF50":3,"BE9L":1},"routes":[["IND","GYY",1,1],["GYY","IND",1,1],["SPI","MDW",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"GPX","nom":"","iata":"","pays":"","maj":"2026-11-29","jours":4,"periode":["2026-11-26","2026-11-29"],"vols":77,"avions":6,"types":{"A320":25,"A319":25,"B734":18},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"GPX","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":86,"avions":6,"types":{"A320":29,"A319":25,"B734":20},"routes":[["DUS","BSL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
