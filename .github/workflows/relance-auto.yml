@@ -1,0 +1,33 @@
+name: Relance automatique des robots en échec
+
+# 01/12/2026 (Pablo : « que tout se répare tout seul ») : toutes les heures, relance une fois les robots de ce dépôt
+# qui ont échoué dans les 3 dernières heures (souvent une erreur passagère : réseau, source lente, GitHub).
+# Un robot qui échoue encore après la relance est signalé par la veille (veille.yml de cotes-et-routes).
+
+on:
+  schedule:
+    - cron: "25 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  relancer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Relancer les échecs récents (une seule fois chacun)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          depuis=$(date -u -d '3 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh api "repos/$REPO/actions/runs?status=failure&per_page=50&created=>$depuis" \
+            --jq '.workflow_runs[] | select(.run_attempt == 1 and .name != "Relance automatique des robots en échec") | "\(.id) \(.name)"' > /tmp/echecs.txt || true
+          if [ ! -s /tmp/echecs.txt ]; then echo "Aucun échec à relancer."; exit 0; fi
+          while read -r id nom; do
+            echo "Relance : $nom ($id)"
+            gh api -X POST "repos/$REPO/actions/runs/$id/rerun-failed-jobs" >/dev/null 2>&1 || echo "  (relance impossible)"
+          done < /tmp/echecs.txt
