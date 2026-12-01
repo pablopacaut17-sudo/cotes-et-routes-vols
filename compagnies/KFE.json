@@ -1,1 +1,1 @@
-{"code":"KFE","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":5,"avions":1,"types":{"F900":5},"routes":[["PSA","CDG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"KFE","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":7,"avions":3,"types":{"F900":5,"GLEX":1,"FA8X":1},"routes":[["DJT","TEB",1,1],["PSA","CDG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

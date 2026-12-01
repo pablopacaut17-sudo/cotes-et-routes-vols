@@ -1,1 +1,1 @@
-{"code":"JWZ","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":26,"avions":3,"types":{"GLF5":14,"LJ60":12},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"JWZ","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":34,"avions":4,"types":{"GLF5":19,"LJ60":15},"routes":[["HOU","CMH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"SOP","nom":"Solinair","iata":"","pays":"Slovenia","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":6,"avions":2,"types":{"A306":6},"routes":[["LEJ","LYS",3,3],["LYS","LEJ",3,3]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"SOP","nom":"Solinair","iata":"","pays":"Slovenia","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":6,"avions":2,"types":{"A306":6},"routes":[["LEJ","LYS",3,3],["LYS","LEJ",3,3]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

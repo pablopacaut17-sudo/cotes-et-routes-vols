@@ -1,0 +1,1 @@
+{"code":"FLD","nom":"Air Falcon","iata":"","pays":"Pakistan","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":5,"avions":2,"types":{"PC12":5},"routes":[["RTM","GRQ",1,1],["GRQ","LEI",1,1],["LEI","GRQ",1,1],["GRQ","RTM",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

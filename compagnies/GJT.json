@@ -1,1 +1,1 @@
-{"code":"GJT","nom":"Gestion Aerea Ajecutiva","iata":"","pays":"Spain","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":5,"avions":1,"types":{"B738":5},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"GJT","nom":"Gestion Aerea Ajecutiva","iata":"","pays":"Spain","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":11,"avions":2,"types":{"B738":11},"routes":[["VNO","AYT",2,1],["AYT","VNO",2,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

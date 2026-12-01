@@ -1,1 +1,1 @@
-{"code":"GJE","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":7,"avions":2,"types":{"GLF4":4,"GLF5":3},"routes":[["ABE","HPN",1,1],["OAK","AUS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"GJE","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":10,"avions":2,"types":{"GLF5":6,"GLF4":4},"routes":[["ABE","HPN",1,1],["OAK","AUS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

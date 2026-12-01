@@ -1,1 +1,1 @@
-{"code":"TRF","nom":"Taxi Air Fret","iata":"","pays":"France","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":148,"avions":29,"types":{"P28A":86,"PA44":7,"GB1":3},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"TRF","nom":"Taxi Air Fret","iata":"","pays":"France","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":191,"avions":38,"types":{"P28A":113,"PA44":10,"GB1":3},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"LAP","nom":"TAM Mercosur","iata":"PZ","pays":"Paraguay","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":34,"avions":10,"types":{"A320":26,"A319":8},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"LAP","nom":"TAM Mercosur","iata":"PZ","pays":"Paraguay","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":42,"avions":12,"types":{"A320":30,"A319":10,"A20N":2},"routes":[["ASU","GRU",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

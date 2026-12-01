@@ -1,1 +1,1 @@
-{"code":"THT","nom":"Air Tahiti Nui","iata":"TN","pays":"France","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":29,"avions":4,"types":{"B789":29},"routes":[["CDG","LAX",4,4]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"THT","nom":"Air Tahiti Nui","iata":"TN","pays":"France","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":34,"avions":4,"types":{"B789":34},"routes":[["CDG","LAX",5,5]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"HKW","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":19,"avions":11,"types":{"C172":18},"routes":[["GRR","TVC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"HKW","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":39,"avions":16,"types":{"C172":38},"routes":[["TVC","MBS",1,1],["MBS","TVC",1,1],["TVC","MBL",1,1],["GRR","TVC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

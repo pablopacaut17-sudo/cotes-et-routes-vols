@@ -1,1 +1,1 @@
-{"code":"FJL","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":85,"avions":8,"types":{"A320":62},"routes":[["DMM","AUH",1,1],["SHJ","AUH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"FJL","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":100,"avions":8,"types":{"A320":75},"routes":[["DMM","AUH",1,1],["SHJ","AUH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

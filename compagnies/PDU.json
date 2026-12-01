@@ -1,1 +1,1 @@
-{"code":"PDU","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":5,"periode":["2026-11-26","2026-11-30"],"vols":17,"avions":9,"types":{"P28A":12,"PA44":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"PDU","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":52,"avions":14,"types":{"P28A":34,"PA44":8},"routes":[["LAF","CMI",2,1],["CMI","LAF",2,1],["SPI","LAF",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

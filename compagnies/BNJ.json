@@ -1,0 +1,1 @@
+{"code":"BNJ","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":5,"avions":1,"types":{"LJ45":5},"routes":[["FNC","DND",1,1],["DND","LGG",1,1],["LGG","AMS",1,1],["AMS","AGP",1,1],["AGP","LGG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
