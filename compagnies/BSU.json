@@ -1,1 +1,1 @@
-{"code":"BSU","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":25,"avions":8,"types":{"C72R":12},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BSU","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":42,"avions":8,"types":{"C72R":19},"routes":[["EWB","NPT",1,1],["EWB","ORH",1,1],["EWB","SWF",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

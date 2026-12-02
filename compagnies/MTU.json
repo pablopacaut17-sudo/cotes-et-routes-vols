@@ -1,1 +1,1 @@
-{"code":"MTU","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":81,"avions":35,"types":{"DA40":32,"PA44":11,"B350":2,"S22T":1},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"MTU","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":184,"avions":44,"types":{"DA40":96,"PA44":20,"S22T":3,"B350":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

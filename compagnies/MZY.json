@@ -1,1 +1,1 @@
-{"code":"MZY","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":8,"avions":6,"types":{"TWEN":3,"P06T":2,"DA42":2,"SIRA":1},"routes":[["TUF","FNI",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"MZY","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":20,"avions":10,"types":{"SIRA":7,"P06T":5,"DA42":5,"TWEN":3},"routes":[["TUF","FNI",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

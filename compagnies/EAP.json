@@ -1,1 +1,1 @@
-{"code":"EAP","nom":"Aero-Pyrenees","iata":"","pays":"France","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":12,"avions":5,"types":{"C172":5,"P68":3,"TB20":2,"P28T":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"EAP","nom":"Aero-Pyrenees","iata":"","pays":"France","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":14,"avions":6,"types":{"C172":5,"P68":3,"TB20":2,"P28T":2,"C77R":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

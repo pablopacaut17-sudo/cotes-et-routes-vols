@@ -1,1 +1,1 @@
-{"code":"ONI","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":7,"avions":2,"types":{"F50":5,"A320":2},"routes":[["FAO","CAT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"ONI","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":10,"avions":2,"types":{"F50":6,"A320":4},"routes":[["FAO","CAT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

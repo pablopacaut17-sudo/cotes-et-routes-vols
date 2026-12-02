@@ -1,1 +1,1 @@
-{"code":"MJR","nom":"Midamerica Jet","iata":"","pays":"United States","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":5,"avions":1,"types":{"E50P":5},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"MJR","nom":"Midamerica Jet","iata":"","pays":"United States","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":7,"avions":2,"types":{"E50P":5,"E55P":2},"routes":[["OWB","CLL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

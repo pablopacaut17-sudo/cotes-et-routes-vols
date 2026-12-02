@@ -1,1 +1,1 @@
-{"code":"WCP","nom":"Primaris Airlines","iata":"FE","pays":"United States","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":9,"avions":1,"types":{"P28A":9},"routes":[["FOD","DSM",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"WCP","nom":"Primaris Airlines","iata":"FE","pays":"United States","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":13,"avions":1,"types":{"P28A":13},"routes":[["FOD","DSM",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

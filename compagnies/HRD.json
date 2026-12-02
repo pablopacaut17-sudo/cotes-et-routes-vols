@@ -1,1 +1,1 @@
-{"code":"HRD","nom":"","iata":"","pays":"","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":11,"avions":6,"types":{"SR20":11},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"HRD","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":21,"avions":8,"types":{"SR20":21},"routes":[["SAV","CRW",1,1],["CRW","IAD",1,1],["CRW","CMH",1,1],["CMH","CRW",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

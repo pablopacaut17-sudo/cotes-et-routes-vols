@@ -1,1 +1,1 @@
-{"code":"TRS","nom":"AirTran Airways","iata":"FL","pays":"United States","maj":"2026-11-30","jours":6,"periode":["2026-11-07","2026-11-30"],"vols":7,"avions":1,"types":{"BE20":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"TRS","nom":"AirTran Airways","iata":"FL","pays":"United States","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":10,"avions":1,"types":{"BE20":4},"routes":[["LAN","SBN",1,1],["SBN","SDF",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
