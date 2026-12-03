@@ -1,0 +1,108 @@
+name: Battement de cœur (relance des robots oubliés)
+
+# 02/12/2026 (Pablo : « je ne veux plus que ça arrive, on ne doit pas perdre de temps ») : GitHub peut cesser de lancer
+# les passages programmés pendant des heures. Ce robot tourne en continu (il se relance lui-même toutes les heures,
+# avec en secours un horaire toutes les 30 minutes) : toutes les 10 minutes, il regarde chaque robot programmé de ce
+# dépôt et le relance s'il n'a pas tourné depuis deux fois son rythme habituel (au moins 75 minutes).
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency: { group: battement, cancel-in-progress: false }
+
+jobs:
+  battre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v5
+        with: { sparse-checkout: .github/workflows }
+      - name: Surveiller et relancer pendant une heure
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PYEOF'
+          import json, os, subprocess, time, datetime, pathlib, statistics
+          REPO = os.environ['REPO']
+          def api(chemin, *args):
+              r = subprocess.run(['gh', 'api', chemin, *args], capture_output=True, text=True)
+              return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip().startswith(('{', '[')) else {}
+          def ts(s):
+              return datetime.datetime.strptime(s, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=datetime.timezone.utc)
+          import re
+          def rythme_cron(texte):
+              """Intervalle prévu (secondes) d'après la ligne cron la plus fréquente du fichier."""
+              mieux = 7 * 86400
+              for c in re.findall(r'cron:\s*["\']([^"\']+)["\']', texte):
+                  p = c.split()
+                  if len(p) < 5:
+                      continue
+                  mi, h, jm, mo, js = p[:5]
+                  if mi.startswith('*/'):
+                      v = int(mi[2:]) * 60
+                  elif ',' in mi and h == '*':
+                      v = 3600 / len(mi.split(','))
+                  elif h == '*':
+                      v = 3600
+                  elif h.startswith('*/'):
+                      v = int(h[2:]) * 3600
+                  elif ',' in h:
+                      v = 86400 / len(h.split(','))
+                  elif js != '*' or jm != '*':
+                      v = 7 * 86400 if js != '*' else 30 * 86400
+                  else:
+                      v = 86400
+                  mieux = min(mieux, v)
+                  quot = locals().get('quot', 0) + (v == 86400)
+              return min(mieux, 86400 / quot) if locals().get('quot') else mieux
+          # robots concernés : programmés (schedule) et relançables (workflow_dispatch), sauf les gardiens eux-mêmes
+          fichiers = {}
+          for f in pathlib.Path('.github/workflows').glob('*.yml'):
+              t = f.read_text(encoding='utf-8', errors='replace')
+              if 'schedule:' in t and 'workflow_dispatch' in t and f.name not in ('battement.yml', 'relance-auto.yml'):
+                  fichiers[f.name] = rythme_cron(t)
+          print(len(fichiers), 'robots programmés surveillés')
+          VUS = {}
+          for tour in range(6):
+              now = datetime.datetime.now(datetime.timezone.utc)
+              for nom in sorted(fichiers):
+                  d = api(f'repos/{REPO}/actions/workflows/{nom}/runs?per_page=30')
+                  runs = d.get('workflow_runs', [])
+                  if not runs:
+                      continue
+                  if any(r.get('status') in ('queued', 'in_progress', 'waiting', 'pending', 'requested') for r in runs[:5]):
+                      continue
+                  # activité réelle : passages programmés, et relances à la main qui ont vraiment fait travailler des robots
+                  # (une simple publication du site, déclenchée par un envoi ou par « publier » seul, ne compte pas)
+                  def reel(r):
+                      if r.get('event') == 'schedule':
+                          return True
+                      if r.get('event') != 'workflow_dispatch':
+                          return False
+                      if r['id'] not in VUS:
+                          jobs = api(f"repos/{REPO}/actions/runs/{r['id']}/jobs?per_page=50").get('jobs', [])
+                          VUS[r['id']] = not jobs or any(j.get('conclusion') != 'skipped' and not j.get('name', '').startswith('publier') for j in jobs)
+                      return VUS[r['id']]
+                  t = sorted(ts(r['created_at']) for r in runs if reel(r)) or sorted(ts(r['created_at']) for r in runs)
+                  tp = sorted(ts(r['created_at']) for r in runs if r.get('event') == 'schedule')  # rythme : passages programmés seulement
+                  ecarts = [(b - a).total_seconds() for a, b in zip(tp, tp[1:]) if (b - a).total_seconds() > 300]
+                  rythme = min(statistics.median(ecarts), fichiers[nom]) if ecarts else fichiers[nom]
+                  attente = (now - t[-1]).total_seconds()
+                  if attente > max(1.5 * rythme, 75 * 60):
+                      print(f'{now:%H:%M} relance de {nom} : rien depuis {attente / 60:.0f} min (rythme habituel {rythme / 60:.0f} min)')
+                      api(f'repos/{REPO}/actions/workflows/{nom}/dispatches', '-X', 'POST', '-f', 'ref=main')
+              if tour < 5:
+                  time.sleep(600)
+          PYEOF
+      - name: Relancer le battement suivant
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/battement.yml/dispatches" -f ref=main || true
