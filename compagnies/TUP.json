@@ -1,1 +1,1 @@
-{"code":"TUP","nom":"Aviastar-Tu","iata":"","pays":"Russia","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":15,"avions":4,"types":{"T204":13,"B752":2},"routes":[["SVO","VKO",2,2]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"TUP","nom":"Aviastar-Tu","iata":"","pays":"Russia","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":18,"avions":4,"types":{"T204":16,"B752":2},"routes":[["SVO","VKO",3,3]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

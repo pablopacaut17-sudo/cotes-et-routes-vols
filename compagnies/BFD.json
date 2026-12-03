@@ -1,1 +1,1 @@
-{"code":"BFD","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":6,"avions":2,"types":{"F2TH":6},"routes":[["PAD","BER",3,3],["BER","PAD",3,3]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BFD","nom":"","iata":"","pays":"","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":7,"avions":2,"types":{"F2TH":7},"routes":[["PAD","BER",4,4],["BER","PAD",3,3]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"BOO","nom":"Bookajet Limited","iata":"","pays":"United Kingdom","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":9,"avions":2,"types":{"HDJT":9},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BOO","nom":"Bookajet Limited","iata":"","pays":"United Kingdom","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":11,"avions":3,"types":{"HDJT":11},"routes":[["NCL","LTN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

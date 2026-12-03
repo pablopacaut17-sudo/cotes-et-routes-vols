@@ -1,1 +1,1 @@
-{"code":"OZT","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":49,"avions":8,"types":{"P28A":47,"PA44":2},"routes":[["SGF","TUL",1,1],["TUL","SGF",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"OZT","nom":"","iata":"","pays":"","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":66,"avions":9,"types":{"P28A":63,"PA44":3},"routes":[["SGF","TUL",1,1],["TUL","SGF",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

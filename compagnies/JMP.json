@@ -1,1 +1,1 @@
-{"code":"JMP","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":11,"avions":2,"types":{"C208":11},"routes":[["CDG","MHG",5,5],["MHG","CDG",3,3]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"JMP","nom":"","iata":"","pays":"","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":18,"avions":3,"types":{"C208":18},"routes":[["CDG","MHG",6,6],["MHG","CDG",4,4]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"RWZ","nom":"Red Wings","iata":"WZ","pays":"Russia","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":61,"avions":15,"types":{"SU95":46,"T204":15},"routes":[["DME","TLV",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"RWZ","nom":"Red Wings","iata":"WZ","pays":"Russia","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":68,"avions":16,"types":{"SU95":51,"T204":17},"routes":[["DME","TLV",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

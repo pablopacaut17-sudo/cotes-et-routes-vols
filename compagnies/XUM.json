@@ -1,1 +1,1 @@
-{"code":"XUM","nom":"","iata":"","pays":"","maj":"2026-12-01","jours":7,"periode":["2026-11-07","2026-12-01"],"vols":56,"avions":1,"types":{"AT76":56},"routes":[["HIN","GMP",28,7],["GMP","HIN",27,7]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"XUM","nom":"","iata":"","pays":"","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":64,"avions":1,"types":{"AT76":64},"routes":[["HIN","GMP",32,8],["GMP","HIN",31,8]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
