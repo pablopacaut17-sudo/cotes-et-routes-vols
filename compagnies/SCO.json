@@ -1,0 +1,1 @@
+{"code":"SCO","nom":"Scoot","iata":"TZ","pays":"Singapore","maj":"2026-12-03","jours":9,"periode":["2026-11-07","2026-12-03"],"vols":5,"avions":1,"types":{"CL35":5},"routes":[["LHR","OSL",2,2],["DJT","BGR",1,1],["BGR","OSL",1,1],["OSL","LHR",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

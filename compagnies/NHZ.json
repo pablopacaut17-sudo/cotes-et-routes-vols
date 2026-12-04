@@ -1,1 +1,1 @@
-{"code":"NHZ","nom":"Nada Air Service","iata":"","pays":"Chad","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":42,"avions":8,"types":{"EC75":33,"A139":8,"A169":1},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"NHZ","nom":"Nada Air Service","iata":"","pays":"Chad","maj":"2026-12-03","jours":9,"periode":["2026-11-07","2026-12-03"],"vols":47,"avions":8,"types":{"EC75":37,"A139":9,"A169":1},"routes":[["ABZ","NWI",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

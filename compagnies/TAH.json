@@ -1,1 +1,1 @@
-{"code":"TAH","nom":"Air Moorea","iata":"","pays":"France","maj":"2026-12-02","jours":8,"periode":["2026-11-07","2026-12-02"],"vols":7,"avions":4,"types":{"B738":3,"A332":3,"A20N":1},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"TAH","nom":"Air Moorea","iata":"","pays":"France","maj":"2026-12-03","jours":9,"periode":["2026-11-07","2026-12-03"],"vols":9,"avions":5,"types":{"B738":3,"A332":3,"B77W":2,"A20N":1},"routes":[["AYT","AMM",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
