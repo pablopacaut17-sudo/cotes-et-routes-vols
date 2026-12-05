@@ -1,1 +1,1 @@
-{"code":"KBV","nom":"Kustbevakningen","iata":"","pays":"Sweden","maj":"2026-12-03","jours":9,"periode":["2026-11-07","2026-12-03"],"vols":8,"avions":1,"types":{"DH8C":8},"routes":[["NYO","GOT",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"KBV","nom":"Kustbevakningen","iata":"","pays":"Sweden","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":9,"avions":1,"types":{"DH8C":9},"routes":[["NYO","GOT",1,1],["NYO","RNB",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

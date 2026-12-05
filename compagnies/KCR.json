@@ -1,1 +1,1 @@
-{"code":"KCR","nom":"","iata":"","pays":"","maj":"2026-12-03","jours":9,"periode":["2026-11-07","2026-12-03"],"vols":7,"avions":1,"types":{"SW4":7},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"KCR","nom":"","iata":"","pays":"","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":9,"avions":1,"types":{"SW4":9},"routes":[["LRD","CAE",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

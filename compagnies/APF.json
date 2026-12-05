@@ -1,1 +1,1 @@
-{"code":"APF","nom":"Amapola Flyg AB","iata":"","pays":"Sweden","maj":"2026-12-03","jours":9,"periode":["2026-11-07","2026-12-03"],"vols":99,"avions":8,"types":{"F50":99},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"APF","nom":"Amapola Flyg AB","iata":"","pays":"Sweden","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":115,"avions":8,"types":{"F50":115},"routes":[["OSL","ARN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

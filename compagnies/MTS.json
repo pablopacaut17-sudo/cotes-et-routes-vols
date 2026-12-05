@@ -1,1 +1,1 @@
-{"code":"MTS","nom":"Mantrust Asahi Airways","iata":"","pays":"Indonesia","maj":"2026-12-03","jours":9,"periode":["2026-11-07","2026-12-03"],"vols":11,"avions":2,"types":{"LJ35":11},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"MTS","nom":"Mantrust Asahi Airways","iata":"","pays":"Indonesia","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":14,"avions":2,"types":{"LJ35":14},"routes":[["TIJ","PHX",1,1],["PHX","HMO",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
