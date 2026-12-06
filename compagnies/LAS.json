@@ -1,1 +1,1 @@
-{"code":"LAS","nom":"","iata":"","pays":"","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":37,"avions":1,"types":{"EC35":20},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"LAS","nom":"","iata":"","pays":"","maj":"2026-12-05","jours":11,"periode":["2026-11-07","2026-12-05"],"vols":48,"avions":2,"types":{"EC35":28,"EC45":3},"routes":[["BRN","GVA",1,1],["GVA","BRN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

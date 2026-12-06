@@ -1,1 +1,1 @@
-{"code":"GDM","nom":"","iata":"","pays":"","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":32,"avions":4,"types":{"P212":17,"BE20":15},"routes":[["CUF","NCE",1,1],["NCE","LIN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"GDM","nom":"","iata":"","pays":"","maj":"2026-12-05","jours":11,"periode":["2026-11-07","2026-12-05"],"vols":36,"avions":4,"types":{"BE20":19,"P212":17},"routes":[["CUF","NCE",1,1],["NCE","LIN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

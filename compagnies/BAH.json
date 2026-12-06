@@ -1,1 +1,1 @@
-{"code":"BAH","nom":"The Amiri Flight","iata":"","pays":"Bahrain","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":6,"avions":2,"types":{"RJ70":3,"GA7C":3},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BAH","nom":"The Amiri Flight","iata":"","pays":"Bahrain","maj":"2026-12-05","jours":11,"periode":["2026-11-07","2026-12-05"],"vols":8,"avions":2,"types":{"RJ70":5,"GA7C":3},"routes":[["DOH","BAH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

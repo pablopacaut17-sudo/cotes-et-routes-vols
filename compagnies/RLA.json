@@ -1,1 +1,1 @@
-{"code":"RLA","nom":"Airlinair","iata":"A5","pays":"France","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":11,"avions":4,"types":{"CL60":5,"T204":4},"routes":[["TBS","VKO",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"RLA","nom":"Airlinair","iata":"A5","pays":"France","maj":"2026-12-05","jours":11,"periode":["2026-11-07","2026-12-05"],"vols":11,"avions":4,"types":{"CL60":5,"T204":4},"routes":[["TBS","VKO",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

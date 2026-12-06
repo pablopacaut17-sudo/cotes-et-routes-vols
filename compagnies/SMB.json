@@ -1,1 +1,1 @@
-{"code":"SMB","nom":"","iata":"","pays":"","maj":"2026-12-04","jours":10,"periode":["2026-11-07","2026-12-04"],"vols":8,"avions":3,"types":{"GA6C":4,"E290":3,"GLF4":1},"routes":[["DWC","LTN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"SMB","nom":"","iata":"","pays":"","maj":"2026-12-05","jours":11,"periode":["2026-11-07","2026-12-05"],"vols":9,"avions":3,"types":{"E290":4,"GA6C":4,"GLF4":1},"routes":[["DWC","LTN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
