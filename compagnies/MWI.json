@@ -1,1 +1,1 @@
-{"code":"MWI","nom":"Malaysia Wings","iata":"","pays":"Malaysia","maj":"2026-12-05","jours":11,"periode":["2026-11-07","2026-12-05"],"vols":28,"avions":2,"types":{"B738":21,"B737":7},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"MWI","nom":"Malaysia Wings","iata":"","pays":"Malaysia","maj":"2026-12-06","jours":12,"periode":["2026-11-07","2026-12-06"],"vols":30,"avions":2,"types":{"B738":23,"B737":7},"routes":[["NBO","JNB",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
