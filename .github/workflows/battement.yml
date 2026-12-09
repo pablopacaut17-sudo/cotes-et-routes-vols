@@ -19,7 +19,7 @@ concurrency: { group: battement, cancel-in-progress: false }
 jobs:
   battre:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
         with: { sparse-checkout: .github/workflows }
@@ -70,7 +70,7 @@ jobs:
                   fichiers[f.name] = rythme_cron(t)
           print(len(fichiers), 'robots programmés surveillés')
           VUS = {}
-          for tour in range(6):
+          for tour in range(1):  # 09/12/2026 : un seul tour (avant : 6 tours de 10 min qui occupaient une place GitHub en permanence dans chaque dépôt)
               now = datetime.datetime.now(datetime.timezone.utc)
               for nom in sorted(fichiers):
                   d = api(f'repos/{REPO}/actions/workflows/{nom}/runs?per_page=30')
@@ -98,11 +98,4 @@ jobs:
                   if attente > max(1.5 * rythme, 75 * 60):
                       print(f'{now:%H:%M} relance de {nom} : rien depuis {attente / 60:.0f} min (rythme habituel {rythme / 60:.0f} min)')
                       api(f'repos/{REPO}/actions/workflows/{nom}/dispatches', '-X', 'POST', '-f', 'ref=main')
-              if tour < 5:
-                  time.sleep(600)
           PYEOF
-      - name: Relancer le battement suivant
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/battement.yml/dispatches" -f ref=main || true
