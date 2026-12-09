@@ -1,1 +1,1 @@
-{"code":"VAR","nom":"","iata":"","pays":"","maj":"2026-12-07","jours":13,"periode":["2026-11-07","2026-12-07"],"vols":1362,"avions":71,"types":{"SR20":1225},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"VAR","nom":"","iata":"","pays":"","maj":"2026-12-08","jours":14,"periode":["2026-11-07","2026-12-08"],"vols":1514,"avions":71,"types":{"SR20":1357},"routes":[["LGB","PSP",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

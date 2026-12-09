@@ -1,1 +1,1 @@
-{"code":"RYL","nom":"Royal Aruban Airline","iata":"V5","pays":"Aruba","maj":"2026-12-07","jours":13,"periode":["2026-11-07","2026-12-07"],"vols":54,"avions":2,"types":{"A321":54},"routes":[["DVO","MNL",5,5]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"RYL","nom":"Royal Aruban Airline","iata":"V5","pays":"Aruba","maj":"2026-12-08","jours":14,"periode":["2026-11-07","2026-12-08"],"vols":59,"avions":2,"types":{"A321":59},"routes":[["DVO","MNL",6,6]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
