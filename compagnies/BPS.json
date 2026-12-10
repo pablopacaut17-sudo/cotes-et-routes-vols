@@ -1,1 +1,1 @@
-{"code":"BPS","nom":"Budapest Aircraft Services/Manx2","iata":"","pays":"Hungary","maj":"2026-12-08","jours":14,"periode":["2026-11-07","2026-12-08"],"vols":50,"avions":2,"types":{"E120":47},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BPS","nom":"Budapest Aircraft Services/Manx2","iata":"","pays":"Hungary","maj":"2026-12-09","jours":15,"periode":["2026-11-07","2026-12-09"],"vols":60,"avions":3,"types":{"E120":55},"routes":[["OSL","HEL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

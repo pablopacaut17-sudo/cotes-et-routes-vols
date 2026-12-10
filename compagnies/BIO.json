@@ -1,1 +1,1 @@
-{"code":"BIO","nom":"","iata":"","pays":"","maj":"2026-12-08","jours":14,"periode":["2026-11-07","2026-12-08"],"vols":30,"avions":7,"types":{"P68":29},"routes":[["RNS","MPL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BIO","nom":"","iata":"","pays":"","maj":"2026-12-09","jours":15,"periode":["2026-11-07","2026-12-09"],"vols":33,"avions":7,"types":{"P68":32},"routes":[["RNS","MPL",1,1],["PMF","VBS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

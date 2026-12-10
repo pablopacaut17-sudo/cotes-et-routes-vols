@@ -1,0 +1,1 @@
+{"code":"DAK","nom":"First Flying","iata":"","pays":"Japan","maj":"2026-12-09","jours":15,"periode":["2026-11-07","2026-12-09"],"vols":6,"avions":1,"types":{"A346":6},"routes":[["MLA","FCO",2,2],["MLA","BGY",1,1],["FCO","FRL",1,1],["FRL","FCO",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

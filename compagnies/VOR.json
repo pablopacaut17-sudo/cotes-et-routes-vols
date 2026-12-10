@@ -1,1 +1,1 @@
-{"code":"VOR","nom":"","iata":"","pays":"","maj":"2026-12-08","jours":14,"periode":["2026-11-07","2026-12-08"],"vols":22,"avions":4,"types":{"DA62":22},"routes":[["OPO","LIS",1,1],["PIK","ANR",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"VOR","nom":"","iata":"","pays":"","maj":"2026-12-09","jours":15,"periode":["2026-11-07","2026-12-09"],"vols":26,"avions":5,"types":{"DA62":25,"P68":1},"routes":[["OPO","LIS",1,1],["PIK","ANR",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

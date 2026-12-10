@@ -1,0 +1,1 @@
+{"code":"KCE","nom":"Irving Oil Transport","iata":"","pays":"Canada","maj":"2026-12-09","jours":15,"periode":["2026-11-07","2026-12-09"],"vols":5,"avions":1,"types":{"CL35":5},"routes":[["YSJ","PSM",1,1],["PSM","YSJ",1,1],["YSJ","ORK",1,1],["ORK","DUB",1,1],["DUB","YSJ",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
