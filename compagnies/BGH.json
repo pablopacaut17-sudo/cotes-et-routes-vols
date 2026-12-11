@@ -1,0 +1,1 @@
+{"code":"BGH","nom":"BH Air","iata":"","pays":"Bulgaria","maj":"2026-12-10","jours":16,"periode":["2026-11-07","2026-12-10"],"vols":5,"avions":3,"types":{"GALX":3,"A320":2},"routes":[["BER","SOF",1,1],["SOF","TUF",1,1],["TUF","SOF",1,1],["SOF","LIN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

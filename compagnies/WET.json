@@ -1,1 +1,1 @@
-{"code":"WET","nom":"","iata":"","pays":"","maj":"2026-12-09","jours":15,"periode":["2026-11-07","2026-12-09"],"vols":20,"avions":2,"types":{"DHC6":11,"A320":9},"routes":[["MUC","STR",2,2],["STR","MUC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"WET","nom":"","iata":"","pays":"","maj":"2026-12-10","jours":16,"periode":["2026-11-07","2026-12-10"],"vols":24,"avions":2,"types":{"DHC6":15,"A320":9},"routes":[["MUC","STR",2,2],["STR","MUC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

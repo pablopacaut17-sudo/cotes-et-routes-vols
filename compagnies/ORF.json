@@ -1,0 +1,1 @@
+{"code":"ORF","nom":"Oman Royal Flight","iata":"","pays":"Oman","maj":"2026-12-10","jours":16,"periode":["2026-11-07","2026-12-10"],"vols":5,"avions":1,"types":{"GLF5":4},"routes":[["MCT","AUH",2,2],["AUH","MCT",2,2]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

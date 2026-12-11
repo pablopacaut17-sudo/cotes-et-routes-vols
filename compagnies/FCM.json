@@ -1,0 +1,1 @@
+{"code":"FCM","nom":"Flybe Finland Oy","iata":"","pays":"Finland","maj":"2026-12-10","jours":16,"periode":["2026-11-07","2026-12-10"],"vols":5,"avions":3,"types":{"AT75":3,"E190":2},"routes":[["HEL","RIX",1,1],["HEL","WAW",1,1],["WAW","HEL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

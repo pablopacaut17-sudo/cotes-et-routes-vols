@@ -1,1 +1,1 @@
-{"code":"NFX","nom":"","iata":"","pays":"","maj":"2026-12-09","jours":15,"periode":["2026-11-07","2026-12-09"],"vols":40,"avions":3,"types":{"B350":40},"routes":[["SJC","BUR",19,9],["BUR","SJC",19,8]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"NFX","nom":"","iata":"","pays":"","maj":"2026-12-10","jours":16,"periode":["2026-11-07","2026-12-10"],"vols":48,"avions":3,"types":{"B350":48},"routes":[["SJC","BUR",23,10],["BUR","SJC",23,9]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
