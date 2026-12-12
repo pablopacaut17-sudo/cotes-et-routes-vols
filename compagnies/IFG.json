@@ -1,1 +1,1 @@
-{"code":"IFG","nom":"","iata":"","pays":"","maj":"2026-12-10","jours":16,"periode":["2026-11-07","2026-12-10"],"vols":489,"avions":16,"types":{"C172":374,"PA44":8},"routes":[["PBG","BTV",1,1],["BTV","PBG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"IFG","nom":"","iata":"","pays":"","maj":"2026-12-11","jours":17,"periode":["2026-11-07","2026-12-11"],"vols":531,"avions":16,"types":{"C172":403,"PA44":9},"routes":[["PBG","BTV",2,2],["BTV","PBG",2,2]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
