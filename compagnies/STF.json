@@ -1,0 +1,1 @@
+{"code":"STF","nom":"SFT-Sudanese Flight","iata":"","pays":"Sudan","maj":"2026-12-12","jours":18,"periode":["2026-11-07","2026-12-12"],"vols":6,"avions":1,"types":{"B737":6},"routes":[["DMK","CNX",1,1],["CNX","DMK",1,1],["HKT","DMK",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
