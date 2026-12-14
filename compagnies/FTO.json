@@ -1,1 +1,1 @@
-{"code":"FTO","nom":"","iata":"","pays":"","maj":"2026-12-12","jours":18,"periode":["2026-11-07","2026-12-12"],"vols":38,"avions":4,"types":{"C208":38},"routes":[["FPO","FLL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"FTO","nom":"","iata":"","pays":"","maj":"2026-12-13","jours":19,"periode":["2026-11-07","2026-12-13"],"vols":42,"avions":4,"types":{"C208":42},"routes":[["FPO","FLL",1,1],["FLL","BIM",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
