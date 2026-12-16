@@ -1,1 +1,1 @@
-{"code":"USY","nom":"","iata":"","pays":"","maj":"2026-12-13","jours":19,"periode":["2026-11-07","2026-12-13"],"vols":31,"avions":2,"types":{"A346":12,"A343":10},"routes":[["CDG","MLA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"USY","nom":"","iata":"","pays":"","maj":"2026-12-15","jours":20,"periode":["2026-11-07","2026-12-15"],"vols":34,"avions":2,"types":{"A343":13,"A346":12},"routes":[["CDG","MLA",1,1],["HHN","ATH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
