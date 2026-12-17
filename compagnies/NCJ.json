@@ -1,1 +1,1 @@
-{"code":"NCJ","nom":"","iata":"","pays":"","maj":"2026-12-15","jours":20,"periode":["2026-11-07","2026-12-15"],"vols":36,"avions":5,"types":{"C56X":16,"PC12":12,"BE30":8},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"NCJ","nom":"","iata":"","pays":"","maj":"2026-12-16","jours":21,"periode":["2026-11-07","2026-12-16"],"vols":44,"avions":5,"types":{"C56X":18,"PC12":15,"BE30":11},"routes":[["LUK","TYS",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
