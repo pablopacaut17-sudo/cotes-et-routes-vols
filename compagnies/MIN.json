@@ -1,1 +1,1 @@
-{"code":"MIN","nom":"","iata":"","pays":"","maj":"2026-12-16","jours":21,"periode":["2026-11-07","2026-12-16"],"vols":78,"avions":4,"types":{"A320":43,"A20N":20,"A319":15},"routes":[["PER","KGI",3,3]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"MIN","nom":"","iata":"","pays":"","maj":"2026-12-17","jours":22,"periode":["2026-11-07","2026-12-17"],"vols":82,"avions":4,"types":{"A320":45,"A20N":22,"A319":15},"routes":[["PER","KGI",3,3],["KGI","PER",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"FXC","nom":"Fortunair Canada","iata":"","pays":"Canada","maj":"2026-12-16","jours":21,"periode":["2026-11-07","2026-12-16"],"vols":17,"avions":6,"types":{"S76":17},"routes":[["FLL","MCO",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"FXC","nom":"Fortunair Canada","iata":"","pays":"Canada","maj":"2026-12-17","jours":22,"periode":["2026-11-07","2026-12-17"],"vols":19,"avions":6,"types":{"S76":19},"routes":[["FLL","MCO",1,1],["LGA","BDL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

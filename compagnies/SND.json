@@ -1,1 +1,1 @@
-{"code":"SND","nom":"Air Samarkand","iata":"","pays":"Uzbekistan","maj":"2026-12-16","jours":21,"periode":["2026-11-07","2026-12-16"],"vols":41,"avions":3,"types":{"C212":33,"A319":8},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"SND","nom":"Air Samarkand","iata":"","pays":"Uzbekistan","maj":"2026-12-17","jours":22,"periode":["2026-11-07","2026-12-17"],"vols":43,"avions":3,"types":{"C212":34,"A319":9},"routes":[["HBA","MEL",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

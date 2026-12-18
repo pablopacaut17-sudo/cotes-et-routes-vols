@@ -1,1 +1,1 @@
-{"code":"HON","nom":"","iata":"","pays":"","maj":"2026-12-16","jours":21,"periode":["2026-11-07","2026-12-16"],"vols":19,"avions":8,"types":{"HDJT":18},"routes":[["GSO","PIA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"HON","nom":"","iata":"","pays":"","maj":"2026-12-17","jours":22,"periode":["2026-11-07","2026-12-17"],"vols":24,"avions":8,"types":{"HDJT":23},"routes":[["GSO","PIA",1,1],["GSO","TRI",1,1],["TRI","GSP",1,1],["GSP","GSO",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
