@@ -1,1 +1,1 @@
-{"code":"PIZ","nom":"","iata":"","pays":"","maj":"2026-12-18","jours":23,"periode":["2026-11-07","2026-12-18"],"vols":30,"avions":1,"types":{"PC12":30},"routes":[["MUC","CDG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"PIZ","nom":"","iata":"","pays":"","maj":"2026-12-19","jours":24,"periode":["2026-11-07","2026-12-19"],"vols":32,"avions":1,"types":{"PC12":32},"routes":[["MUC","CDG",1,1],["ZRH","BRU",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

@@ -1,1 +1,1 @@
-{"code":"EKT","nom":"","iata":"","pays":"","maj":"2026-12-18","jours":23,"periode":["2026-11-07","2026-12-18"],"vols":16,"avions":4,"types":{"DA42":8,"DA62":8},"routes":[["BDS","CAG",1,1],["MLA","CAG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"EKT","nom":"","iata":"","pays":"","maj":"2026-12-19","jours":24,"periode":["2026-11-07","2026-12-19"],"vols":17,"avions":4,"types":{"DA62":9,"DA42":8},"routes":[["BDS","CAG",1,1],["MLA","CAG",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
