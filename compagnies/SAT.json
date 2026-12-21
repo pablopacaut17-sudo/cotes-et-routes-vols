@@ -1,1 +1,1 @@
-{"code":"SAT","nom":"SATA Air Acores","iata":"SP","pays":"Portugal","maj":"2026-12-19","jours":24,"periode":["2026-11-07","2026-12-19"],"vols":420,"avions":5,"types":{"DH8D":278,"DH8B":32},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"SAT","nom":"SATA Air Acores","iata":"SP","pays":"Portugal","maj":"2026-12-20","jours":25,"periode":["2026-11-07","2026-12-20"],"vols":445,"avions":5,"types":{"DH8D":295,"DH8B":34},"routes":[["PDL","FNC",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

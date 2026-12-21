@@ -1,0 +1,1 @@
+{"code":"PSA","nom":"Pacific Island Aviation","iata":"","pays":"United States","maj":"2026-12-20","jours":25,"periode":["2026-11-07","2026-12-20"],"vols":5,"avions":4,"types":{"CRJ7":4,"CRJ9":1},"routes":[["CAK","ORD",3,3],["CAK","CLT",1,1],["CAK","DCA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
