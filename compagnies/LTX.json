@@ -1,1 +1,1 @@
-{"code":"LTX","nom":"","iata":"","pays":"","maj":"2026-12-20","jours":25,"periode":["2026-11-07","2026-12-20"],"vols":16,"avions":0,"types":{},"routes":[["CTS","NRT",1,1],["NRT","CTS",1,1],["CTS","ICN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"LTX","nom":"","iata":"","pays":"","maj":"2026-12-21","jours":26,"periode":["2026-11-07","2026-12-21"],"vols":20,"avions":0,"types":{},"routes":[["CTS","NRT",2,2],["NRT","CTS",2,2],["CTS","ICN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
