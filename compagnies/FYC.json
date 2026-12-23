@@ -1,1 +1,1 @@
-{"code":"FYC","nom":"","iata":"","pays":"","maj":"2026-12-21","jours":26,"periode":["2026-11-07","2026-12-21"],"vols":205,"avions":3,"types":{"A320":205},"routes":[["KWI","DXB",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"FYC","nom":"","iata":"","pays":"","maj":"2026-12-22","jours":27,"periode":["2026-11-07","2026-12-22"],"vols":212,"avions":3,"types":{"A320":212},"routes":[["KWI","DXB",1,1],["SHJ","EVN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
