@@ -1,0 +1,1 @@
+{"code":"MTC","nom":"Mountain Air Company","iata":"N4","pays":"Sierra Leone","maj":"2026-12-23","jours":28,"periode":["2026-11-07","2026-12-23"],"vols":5,"avions":5,"types":{"A321":2,"A320":2,"A21N":1},"routes":[["YYC","YVR",2,1],["MCO","DFW",1,1],["PIT","PHL",1,1],["YYC","BFI",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
