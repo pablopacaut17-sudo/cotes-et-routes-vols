@@ -1,1 +1,1 @@
-{"code":"BJN","nom":"","iata":"","pays":"","maj":"2026-12-24","jours":28,"periode":["2026-11-26","2026-12-24"],"vols":170,"avions":6,"types":{"B738":162,"A319":3,"GLF6":3,"B737":2},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"BJN","nom":"","iata":"","pays":"","maj":"2026-12-25","jours":28,"periode":["2026-11-27","2026-12-25"],"vols":168,"avions":6,"types":{"B738":158,"A319":5,"GLF6":3,"B737":2},"routes":[["FUK","KIX",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

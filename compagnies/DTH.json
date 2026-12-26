@@ -1,1 +1,1 @@
-{"code":"DTH","nom":"Tassili Airlines","iata":"SF","pays":"Algeria","maj":"2026-12-24","jours":28,"periode":["2026-11-26","2026-12-24"],"vols":243,"avions":10,"types":{"B738":179,"DH8D":64},"routes":[],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"DTH","nom":"Tassili Airlines","iata":"SF","pays":"Algeria","maj":"2026-12-25","jours":28,"periode":["2026-11-27","2026-12-25"],"vols":253,"avions":10,"types":{"B738":187,"DH8D":66},"routes":[["ORN","ALG",3,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
