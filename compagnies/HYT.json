@@ -1,1 +1,1 @@
-{"code":"HYT","nom":"","iata":"","pays":"","maj":"2026-12-28","jours":28,"periode":["2026-11-30","2026-12-28"],"vols":184,"avions":7,"types":{"B752":168,"B763":16},"routes":[["ICN","MNL",9,9]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"HYT","nom":"","iata":"","pays":"","maj":"2026-12-29","jours":28,"periode":["2026-12-01","2026-12-29"],"vols":183,"avions":7,"types":{"B752":167,"B763":16},"routes":[["ICN","MNL",9,9],["MNL","ICN",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
