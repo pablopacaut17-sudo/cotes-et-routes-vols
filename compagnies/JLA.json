@@ -1,0 +1,1 @@
+{"code":"JLA","nom":"MIA Airlines","iata":"","pays":"Romania","maj":"2026-12-30","jours":28,"periode":["2026-12-02","2026-12-30"],"vols":5,"avions":1,"types":{"C56X":5},"routes":[["IAD","SWF",1,1],["SWF","DSM",1,1],["DSM","OMA",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

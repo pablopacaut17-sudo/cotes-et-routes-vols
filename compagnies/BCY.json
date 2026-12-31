@@ -1,1 +1,0 @@
-{"code":"BCY","nom":"CityJet","iata":"WX","pays":"Ireland","maj":"2026-12-29","jours":28,"periode":["2026-12-01","2026-12-29"],"vols":5,"avions":3,"types":{"CRJ9":4},"routes":[["DUS","CPH",1,1],["VIE","CPH",1,1],["AMS","CPH",1,1],["GVA","CPH",1,1],["AAR","CPH",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

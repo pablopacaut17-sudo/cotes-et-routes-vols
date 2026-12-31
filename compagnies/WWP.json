@@ -1,1 +1,1 @@
-{"code":"WWP","nom":"","iata":"","pays":"","maj":"2026-12-29","jours":28,"periode":["2026-12-01","2026-12-29"],"vols":61,"avions":2,"types":{"B738":61},"routes":[["KIN","PTY",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"WWP","nom":"","iata":"","pays":"","maj":"2026-12-30","jours":28,"periode":["2026-12-02","2026-12-30"],"vols":58,"avions":2,"types":{"B738":58},"routes":[["KIN","PTY",1,1],["PAC","PTY",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

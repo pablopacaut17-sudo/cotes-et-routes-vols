@@ -1,1 +1,1 @@
-{"code":"KME","nom":"","iata":"","pays":"","maj":"2026-12-29","jours":28,"periode":["2026-12-01","2026-12-29"],"vols":278,"avions":4,"types":{"A319":117,"A320":108},"routes":[["BKK","KUL",7,7],["BKK","SZX",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"KME","nom":"","iata":"","pays":"","maj":"2026-12-30","jours":28,"periode":["2026-12-02","2026-12-30"],"vols":275,"avions":4,"types":{"A320":111,"A319":111},"routes":[["BKK","KUL",6,6],["BKK","SZX",1,1]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}

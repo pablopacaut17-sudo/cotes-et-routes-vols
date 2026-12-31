@@ -1,1 +1,1 @@
-{"code":"AJX","nom":"Air Japan","iata":"NQ","pays":"Japan","maj":"2026-12-29","jours":28,"periode":["2026-12-01","2026-12-29"],"vols":74,"avions":11,"types":{"B789":74},"routes":[["NRT","SIN",19,19]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
+{"code":"AJX","nom":"Air Japan","iata":"NQ","pays":"Japan","maj":"2026-12-30","jours":28,"periode":["2026-12-02","2026-12-30"],"vols":74,"avions":10,"types":{"B789":74},"routes":[["NRT","SIN",19,19]],"source":"ADSB.lol (ODbL 1.0) ; noms des compagnies : OpenFlights (ODbL 1.0)"}
